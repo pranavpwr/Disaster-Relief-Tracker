@@ -1,0 +1,59 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build outputs
+build/
+dist/
+.tmp/
+.temp/
+
+# Environment variables
+.env
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Parcel / Next / Gatsby / CRA
+.cache/
+.next/
+.out/
+public/build/
+
+# React
+frontend/node_modules/
+frontend/build/
+
+# Backend
+backend/node_modules/
+backend/coverage/
+
+# Misc
+*.tgz
+*.tar.gz
+.sass-cache/
